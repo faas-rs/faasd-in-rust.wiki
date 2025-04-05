@@ -2,16 +2,17 @@ Thanks to the `nix`, we can easily develop the project in a reproducible environ
 
 # nix environment
 
-Installing nix
+### Installing nix
+
 https://nixos.org/download/#nix-install-linux
 
-Use home-manager to manage nix features (flakes) and direnv (Optional)
+### Use home-manager to manage nix features (flakes) and direnv (Optional)
 https://nix-community.github.io/home-manager/index.xhtml#sec-install-standalone
 
-Use direnv for development environment activation
+### Use direnv for development environment activation
 https://github.com/nix-community/nix-direnv#via-home-manager
 
-Install VSCode extension for automatically environment activation
+### Install VSCode extension for automatically environment activation
 We have recommand extensions:
 - **pinage404.nix-extension-pack**: provide direnv and essentials for activating nix dev env
 - **rust-lang.rust-analyzer**: Rust language support
